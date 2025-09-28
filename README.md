@@ -1,7 +1,3 @@
-Got it! Here's a **well-structured README** for your Bank Account Management System in Java. You can place it as `README.md` in your repo:
-
----
-
 # Java Bank Account Management System
 
 ## Overview
